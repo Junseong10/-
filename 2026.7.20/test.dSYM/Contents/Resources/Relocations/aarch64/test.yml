@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     "/Users/junseong/자바 수업/2026.7.20/test"
+relocations:     []
+...
